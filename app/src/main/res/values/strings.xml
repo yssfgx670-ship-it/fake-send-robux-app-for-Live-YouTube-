@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">BuxPrank</string>
+    <string name="sim_badge_label">SIMULATION ONLY • FAKE ROBUX</string>
+    <string name="sim_disclaimer_short">For pranks &amp; fun only. Not affiliated with Roblox. No real Robux are created or sent.</string>
+
+    <!-- Navigation -->
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_send">Send</string>
+    <string name="nav_history">Activity</string>
+
+    <!-- Wallet Screen -->
+    <string name="wallet_header_title">Fake Robux Vault</string>
+    <string name="wallet_balance_label">Your Simulated Balance</string>
+    <string name="wallet_currency_suffix">R$</string>
+    <string name="wallet_add_custom_cta">Add Any Fake Robux</string>
+    <string name="wallet_set_exact_cta">Set Custom Balance</string>
+    <string name="wallet_quick_boost_title">Instant Fake Top-Up</string>
+    <string name="wallet_unlimited_mode_title">Unlimited Prank Mode</string>
+    <string name="wallet_unlimited_mode_desc">Send any fake amount without deducting from your vault balance</string>
+    <string name="wallet_send_shortcut">Send Fake R$ Now</string>
+    <string name="wallet_reset_cta">Reset</string>
+    <string name="wallet_recent_activity">Recent Fake Activity</string>
+    <string name="wallet_view_all">View All</string>
+
+    <!-- Custom Add / Set Dialog -->
+    <string name="dialog_add_title">Add Fake Robux</string>
+    <string name="dialog_set_title">Set Custom Fake Balance</string>
+    <string name="dialog_amount_label">Fake Robux Amount</string>
+    <string name="dialog_amount_hint">Enter any amount (e.g. 500000)</string>
+    <string name="dialog_note_label">Vault Label (Optional)</string>
+    <string name="dialog_note_hint">e.g. Mega Prank Stash</string>
+    <string name="dialog_confirm_add">Add to Vault</string>
+    <string name="dialog_confirm_set">Set Balance</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="error_invalid_amount">Enter a valid amount greater than 0</string>
+    <string name="error_amount_too_large">Maximum simulated limit is 999,999,999,999 R$</string>
+
+    <!-- Send Screen -->
+    <string name="send_header_title">Send Fake Robux</string>
+    <string name="send_recipient_label">Recipient Username</string>
+    <string name="send_recipient_hint">e.g. @BestFriend</string>
+    <string name="send_quick_friends">Quick Friends</string>
+    <string name="send_amount_label">Fake Robux to Send</string>
+    <string name="send_amount_hint">Enter any fake amount</string>
+    <string name="send_note_label">Gift Message (Optional)</string>
+    <string name="send_note_hint">Enjoy the gamepass!</string>
+    <string name="send_avatar_color">Badge Color</string>
+    <string name="send_cta_button">Send Fake Robux</string>
+    <string name="send_processing_title">Simulating Transfer…</string>
+    <string name="send_processing_subtitle">Generating prank receipt for %1$s</string>
+    <string name="error_empty_recipient">Enter a recipient username first</string>
+    <string name="error_insufficient_balance">Not enough fake R$! Top up your vault or turn on Unlimited Mode.</string>
+    <string name="send_max_chip">Max</string>
+
+    <!-- Receipt Modal -->
+    <string name="receipt_badge">FAKE PRANK RECEIPT</string>
+    <string name="receipt_sent_title">Fake Robux Sent!</string>
+    <string name="receipt_added_title">Fake Robux Added!</string>
+    <string name="receipt_to_label">Recipient</string>
+    <string name="receipt_tx_id_label">Prank Ref ID</string>
+    <string name="receipt_status_label">Simulation Status</string>
+    <string name="receipt_status_value">Completed (Fake)</string>
+    <string name="receipt_note_label">Message</string>
+    <string name="receipt_done_cta">Done</string>
+    <string name="receipt_send_again">Send More</string>
+
+    <!-- History Screen -->
+    <string name="history_header_title">Prank Activity</string>
+    <string name="history_clear_cta">Clear All</string>
+    <string name="history_empty_title">Vault Activity is Empty</string>
+    <string name="history_empty_subtitle">Add any fake Robux or send a prank transfer to see simulated receipts here.</string>
+    <string name="history_tap_receipt">Tap any item to view its prank receipt</string>
+    <string name="history_sent_to">Sent to %1$s</string>
+    <string name="history_added_vault">Added to Fake Vault</string>
+    <string name="history_set_vault">Custom Balance Set</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_vault_banner">Arcade coin vault banner artwork</string>
+    <string name="cd_empty_vault">Empty vault illustration</string>
+    <string name="cd_robux_emblem">Simulated Robux emblem</string>
+    <string name="cd_clear_history">Clear activity history</string>
+    <string name="cd_close_dialog">Close dialog</string>
+</resources>

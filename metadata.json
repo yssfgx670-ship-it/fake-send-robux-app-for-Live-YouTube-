@@ -1,0 +1,6 @@
+{
+  "name": "BuxPrank",
+  "description": "Playful fake Robux wallet and transfer prank simulator where you can add any virtual Robux amount and simulate sending gifts to friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
